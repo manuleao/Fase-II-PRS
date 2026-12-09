@@ -26,7 +26,9 @@ A pasta `data/` deve conter os CSVs originais ou `.csv.gz`: orders, order_items,
 
 **Modelagem:** `results/modelo_risco_atraso.joblib`, `results/previsoes_teste.csv`, `results/avaliacao_modelo.json` (partição temporal 80%/20%, ROC AUC, average precision, precisão, recall e F1).
 
-**Dashboards:** `01_desempenho_logistico.html`, `02_qualidade_e_predicao.html` e `03_explorador_uf_mes.html` (filtro UF/mês). Os gráficos carregam Plotly via CDN na abertura; é preciso internet para a interação.
+**Dashboards:** - [Desempenho logístico e avaliações](https://manuleao.github.io/Fase-II-PRS/01.html);
+- [Qualidade dos dados e previsão de atraso](https://manuleao.github.io/Fase-II-PRS/02.html);
+- [Explorador de indicadores por UF e mês](https://manuleao.github.io/Fase-II-PRS/03.html). -> Os gráficos carregam Plotly via CDN na abertura; é preciso internet para a interação.
 
 ## Obs.:
 
