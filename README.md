@@ -35,7 +35,7 @@ Os dados de pedidos, clientes, itens e avaliações são limpos, integrados e va
 - [Qualidade dos dados e previsão de atraso](https://manuleao.github.io/Fase-II-PRS/02.html)
 - [Explorador de indicadores por UF e mês](https://manuleao.github.io/Fase-II-PRS/03.html)
 
-Os painéis precisam de conexão com a internet para carregar o Plotly.
+Os três dashboards publicados no GitHub Pages ficam na raiz do repositório. Ao executar o pipeline, os HTMLs são gerados em results/dashboards/. Os painéis precisam de conexão com a internet para carregar o Plotly.
 
 ## Limitações
 
