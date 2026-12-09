@@ -1,5 +1,4 @@
 # Dicionário de dados e regras de qualidade
-
 Fonte: **Brazilian E-Commerce Public Dataset by Olist (2016–2018)**, Kaggle, licença CC BY-NC-SA 4.0.
 
 | Campo | Tabela original | Significado | Tratamento |
@@ -15,7 +14,6 @@ Fonte: **Brazilian E-Commerce Public Dataset by Olist (2016–2018)**, Kaggle, l
 | `review_score` | order_reviews | nota de 1 a 5 | mantém evento de avaliação mais recente por pedido |
 
 ## Fórmulas
-
 - **Entregas analisáveis:** contagem de pedidos `delivered` distintos com datas de compra, entrega e estimativa coerentes.
 - **Taxa de atraso:** entregas analisáveis com `entrega_real > entrega_estimada` / entregas analisáveis ×100.
 - **Tempo médio de entrega:** média de `(entrega_real - compra)` em dias corridos, apenas entregas analisáveis.
