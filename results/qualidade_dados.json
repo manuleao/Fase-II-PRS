@@ -1,0 +1,20 @@
+{
+  "pedidos_brutos": 99441,
+  "pedidos_duplicados_id": 0,
+  "clientes_duplicados_id": 0,
+  "itens_brutos": 112650,
+  "itens_duplicados_chave": 0,
+  "itens_price_invalidos": 0,
+  "itens_freight_value_invalidos": 0,
+  "avaliacoes_multiplas_pedido": 551,
+  "pedidos_unicos": 99441,
+  "linhas_se_join_direto_itens": 113425,
+  "inflacao_contagem_sem_agregacao": 13984,
+  "registros_avaliacao_fora_1_5": 0,
+  "pedidos_entregues_status": 96478,
+  "entregas_validas_para_prazo": 96470,
+  "entregas_descartadas_da_analise_prazo": 8,
+  "entregas_validas_sem_nota": 646,
+  "pedidos_sem_uf": 0,
+  "origem": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
+}

@@ -1,0 +1,33 @@
+{
+  "tipo": "classificacao_de_risco_de_atraso",
+  "estimador": "regressao_logistica_com_pesos_de_classe",
+  "particao": "80% treino, 20% teste por data de compra (sem embaralhar)",
+  "treino_n": 77176,
+  "teste_n": 19294,
+  "taxa_atraso_teste_pct": 3.49,
+  "roc_auc": 0.6968,
+  "average_precision": 0.0713,
+  "precision_threshold_05": 0.0601,
+  "recall_threshold_05": 0.7656,
+  "f1_threshold_05": 0.1114,
+  "limiar": 0.5,
+  "acuracia": 0.5734943505753084,
+  "baseline_sempre_no_prazo": {
+    "roc_auc": 0.5,
+    "precisao": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "acuracia": 0.9650668601637815
+  },
+  "matriz_confusao": [
+    [
+      10549,
+      8071
+    ],
+    [
+      158,
+      516
+    ]
+  ],
+  "observacao": "Predição histórica avaliada fora da amostra. Não demonstra causalidade nem previsão de 2026."
+}

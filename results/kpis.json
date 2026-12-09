@@ -1,0 +1,20 @@
+{
+  "pedidos_entregues_total_status": 96478,
+  "pedidos_com_datas_validas": 96470,
+  "entregas_atrasadas": 6534,
+  "taxa_atraso_pct": 6.77,
+  "tempo_medio_entrega_dias": 12.56,
+  "pedidos_avaliados_validos": 95824,
+  "avaliacao_media": 4.156,
+  "taxa_avaliacoes_negativas_pct": 12.81,
+  "valor_itens_pedidos_entregues_brl": 13221498.11,
+  "ticket_medio_itens_entregues_brl": 137.04,
+  "nota_media_atrasados": 2.2708039492242595,
+  "nota_media_no_prazo": 4.2902407119618085,
+  "diferenca_nota_atrasados_menos_prazo": -2.019,
+  "h2_diferenca_nota_ic95": [
+    -2.059,
+    -1.98
+  ],
+  "h2_teste_welch_p_valor": 0.0
+}
