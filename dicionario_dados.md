@@ -25,9 +25,3 @@ Fonte: **Brazilian E-Commerce Public Dataset by Olist (2016–2018)**, Kaggle, l
 - **Pedidos duplicados:** uma linha por `order_id` em pedidos, agregação de itens antes do vínculo e uma avaliação por pedido.
 
 A base contém registros históricos; qualquer decisão operacional atual exigiria dados atualizados.
-
-### Fonte metodológica das aulas
-- Aula 7: CRISP-DM / KDD; 
-- Aula 8: GitHub Pages; 
-- Aula 9: dashboards e indicadores; 
-- Aula 10: aprendizado supervisionado.
