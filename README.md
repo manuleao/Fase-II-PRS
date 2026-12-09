@@ -1,36 +1,42 @@
-# Projeto em BI e Analytics -> Fase 2 - PUCRS
+# Projeto em BI e Analytics — Fase 2 (PUCRS)
 
-**Projeto acadêmico ** Fonte: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (2016–2018).
+Projeto acadêmico com dados públicos da Olist, referentes ao período de 2016 a 2018.
+
+**Fonte dos dados:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce).
 
 ## Objetivo
 
-Produzir indicadores reproduzíveis de pontualidade e avaliações de clientes e estimar o risco de atraso de entregas com regressão logística.
+Acompanhar a pontualidade das entregas e as avaliações dos clientes, além de estimar o risco de atraso com regressão logística.
 
-## Execução:
-- Execute as células na ordem. O notebook baixa a base original via KaggleHub; se necessário, recorre ao espelho acadêmico comprimido.
-- Aguarde o cálculo e baixe `BI_Olist_resultados.zip` contendo KPIs e tabelas de auditoria
+## Como executar
 
-## Execução local:
+Na raiz do repositório, rode:
 
 ```bash
 pip install -r requirements.txt
-python -m src.pipeline --data-dir data --output-dir results --no-download```
+python -m src.pipeline --data-dir data --output-dir results --no-download
+```
 
-A pasta `data/` deve conter os CSVs originais ou `.csv.gz`: orders, order_items, customers, order_reviews. O script tenta obtê-los automaticamente quando há acesso à internet.
+O comando usa os quatro arquivos `.csv.gz` disponíveis em `data/` e grava os resultados em `results/`.
 
 ## Arquitetura
 
-`Kaggle Olist CSV → Python/pandas (inspeção, chaves, limpeza, agregações) → tabela fato de pedidos → KPIs e dashboards Plotly HTML → regressão logística scikit-learn (risco histórico de atraso) → relatório executivo`.
+Os dados de pedidos, clientes, itens e avaliações são limpos, integrados e validados em Python com pandas. A base tratada mantém uma linha por pedido e alimenta os indicadores, os dashboards em Plotly e o modelo de regressão logística em scikit-learn.
 
-**Auditoria:** `results/qualidade_dados.json`, `results/kpis.json`, `results/mensal.csv`, `results/estados.csv`, `results/fato_pedidos_validada.csv`.
+## Resultados e documentação
 
-**Modelagem:** `results/modelo_risco_atraso.joblib`, `results/previsoes_teste.csv`, `results/avaliacao_modelo.json` (partição temporal 80%/20%, ROC AUC, average precision, precisão, recall e F1).
+- **Indicadores e auditoria:** `results/kpis.json` e `results/qualidade_dados.json`.
+- **Avaliação do modelo:** `results/avaliacao_modelo.json`. O teste usa os 20% finais dos registros, ordenados pela data da compra. A comparação com o baseline é apresentada no relatório.
+- **Dicionário de dados:** [dicionario_dados.md](dicionario_dados.md).
 
-**Dashboards:** - [Desempenho logístico e avaliações](https://manuleao.github.io/Fase-II-PRS/01.html);
-- [Qualidade dos dados e previsão de atraso](https://manuleao.github.io/Fase-II-PRS/02.html);
-- [Explorador de indicadores por UF e mês](https://manuleao.github.io/Fase-II-PRS/03.html). -> Os gráficos carregam Plotly via CDN na abertura; é preciso internet para a interação.
+## Dashboards interativos
 
-## Obs.:
+- [Desempenho logístico e avaliações](https://manuleao.github.io/Fase-II-PRS/01.html)
+- [Qualidade dos dados e previsão de atraso](https://manuleao.github.io/Fase-II-PRS/02.html)
+- [Explorador de indicadores por UF e mês](https://manuleao.github.io/Fase-II-PRS/03.html)
 
-- A análise é retrospectiva (2016–2018) e não informa desempenho atual.
-- Estudo de caso **hipotético** apoiado em dados públicos.
+Os painéis precisam de conexão com a internet para carregar o Plotly.
+
+## Limitações
+
+O projeto é um estudo de caso hipotético com dados históricos de 2016 a 2018. Os resultados descrevem o período analisado.
