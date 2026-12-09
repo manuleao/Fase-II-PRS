@@ -3,7 +3,7 @@ Fonte: **Brazilian E-Commerce Public Dataset by Olist (2016–2018)**, Kaggle, l
 
 | Campo | Tabela original | Significado | Tratamento |
 |---|---|---|---|
-| `order_id` | orders, items, reviews | identificador do pedido | chave única na tabela fato; `nunique` nos KPIs |
+| `order_id` | orders, oders_items, order_reviews | identificador do pedido | chave única na tabela fato; `nunique` nos KPIs |
 | `customer_id` | orders, customers | identifica registro do cliente para o pedido | vínculo muitos-para-um |
 | `customer_state` | customers | UF de destino | categoria; ausentes reportados |
 | `order_status` | orders | situação do pedido | somente `delivered` para entregas |
