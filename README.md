@@ -14,10 +14,9 @@ Produzir indicadores reproduzíveis de pontualidade e avaliações de clientes e
 
 ```bash
 pip install -r requirements.txt
-python -m src.pipeline --data-dir data/raw --output-dir results
-```
+python -m src.pipeline --data-dir data --output-dir results --no-download```
 
-A pasta `data/raw/` deve conter os CSVs originais ou `.csv.gz`: orders, order_items, customers, order_reviews. O script tenta obtê-los automaticamente quando há acesso à internet.
+A pasta `data/` deve conter os CSVs originais ou `.csv.gz`: orders, order_items, customers, order_reviews. O script tenta obtê-los automaticamente quando há acesso à internet.
 
 ## Arquitetura
 
